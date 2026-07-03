@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+.navbar{
+    background:#ff4d4d;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    padding:20px;
+}
+
+.book-card{
+    background:black;
+    color: white;
+    width:300px;
+    display:inline-block;
+    vertical-align:top;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.book-card h2{
+    color:#ff4d4d;
+}
+
+.book-card button{
+    margin-top:15px;
+    background:#ff4d4d;
+    color:white;
+    border:none;
+    padding:10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.add-btn{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:none;
+    background:#ff4d4d;
+    color:white;
+    font-size:30px;
+    position:fixed;
+    right:30px;
+    bottom:30px;
+    cursor:pointer;
+}
+
+.overlay{
+    background:black;
+    opacity:0.8;
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    display:none;
+}
+
+.popup-box{
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:10px;
+    position:fixed;
+    top:20%;
+    left:35%;
+    display:none;
+}
+
+.popup-box input,
+.popup-box textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.popup-box button{
+    padding:10px 20px;
+    background:#ff4d4d;
+    color:white;
+    border:none;
+    cursor:pointer;
+}

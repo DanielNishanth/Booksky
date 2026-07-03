@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksky</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookSky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <h1>BookSky</h1>
+    </div>
+
+    <div class="container" id="book-container">
+
+        <div class="book-card">
+            <h2>Rich Dad Poor Dad</h2>
+            <h4>Robert</h4>
+            <p>
+                A personal finance book that teaches the importance of financial education.
+            </p>
+            <button onclick="deleteBook(event)">Delete</button>
+        </div>
+
+    </div>
+
+    <button class="add-btn" id="add-popup-btn">+</button>
+
+    <!-- Popup -->
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="popup-box" id="popup-box">
+
+        <h2>Add Book</h2>
+
+        <input type="text" id="book-title" placeholder="Book Title">
+
+        <input type="text" id="book-author" placeholder="Book Author">
+
+        <textarea id="book-description" placeholder="Short Description"></textarea>
+
+        <button id="add-book">ADD</button>
+        <button id="cancel-popup">CANCEL</button>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
